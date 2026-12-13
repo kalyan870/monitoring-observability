@@ -7,6 +7,12 @@
 
 <p align="center">HTML · CSS · JavaScript · Browser local storage · Ollama API</p>
 
+## Dashboard preview
+
+The hosted dashboard displays local demonstration metrics. This repository does not include a telemetry collector or production monitoring backend, so the values are not a live service-wide feed.
+
+![SLM observability dashboard with demonstration latency and cost metrics](docs/screenshots/slm-observability-demo.webp)
+
 ## Project overview
 
 The app is a static, client-side observability workbench. Its panels organize trace, latency, cost, quality, and CI-gating interactions. The browser stores the dashboard state locally; the CI-gating flow can send a generation request to the Ollama URL configured in the page.
