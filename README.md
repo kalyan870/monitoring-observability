@@ -1,5 +1,7 @@
 # SLM Observability Lab
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Fmonitoring-observability-181717?style=flat-square&logo=github)](https://github.com/kalyan870/monitoring-observability) [![Primary language](https://img.shields.io/badge/Primary%20language-CSS-2563eb?style=flat-square)](https://github.com/kalyan870/monitoring-observability) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://monitoring-observability.vercel.app/)
+
 <p align="center"><strong>A browser dashboard prototype for exploring traces, latency, cost estimates, quality checks, and CI-style gates for local language-model workflows.</strong></p>
 **Live link:** [https://monitoring-observability.vercel.app/](https://monitoring-observability.vercel.app/)
 
